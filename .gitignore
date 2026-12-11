@@ -1,0 +1,9 @@
+# Build output
+.build/
+dist/
+.swiftpm/
+*.xcodeproj
+
+# Mac and local tool files
+.DS_Store
+.claude/
